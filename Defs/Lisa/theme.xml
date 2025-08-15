@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<MusicExpanded.ThemeDef>
+		<defName>ME_LI</defName>
+		<label>Music Expanded: Lisa</label>
+		<description>Journey through the haunting, post-apocalyptic world of Lisa, where fragile hope and brutal violence intertwine. From melancholic ballads to intense, driving anthems, this collection weaves the game’s eclectic soundtrack into your RimWorld colony, amplifying moments of despair, camaraderie, and eerie calm.</description>
+		<iconPath>UI/Icons/Lisa</iconPath>
+		<tracks>
+			<!-- Ambient Tracks -->
+			<li>ME_LI_003</li>
+			<li>ME_LI_004</li>
+			<li>ME_LI_005</li>
+			<li>ME_LI_007</li>
+			<li>ME_LI_008</li>
+			<li>ME_LI_009</li>
+			<li>ME_LI_010</li>
+			<li>ME_LI_011</li>
+			<li>ME_LI_014</li>
+			<li>ME_LI_017</li>
+			<li>ME_LI_018</li>
+			<li>ME_LI_020</li>
+			<li>ME_LI_021</li>
+			<li>ME_LI_022</li>
+			<li>ME_LI_030</li>
+			<li>ME_LI_031</li>
+			<li>ME_LI_040</li>
+			<li>ME_LI_041</li>
+			<li>ME_LI_042</li>
+			<li>ME_LI_043</li>
+			<li>ME_LI_045</li>
+			<li>ME_LI_048</li>
+			<li>ME_LI_050</li>
+			<li>ME_LI_053</li>
+			<li>ME_LI_054</li>
+			<li>ME_LI_056</li>
+			<li>ME_LI_058</li>
+			<li>ME_LI_060</li>
+			<li>ME_LI_062</li>
+			<li>ME_LI_063</li>
+
+			<!-- Menu Tracks -->
+			<li>ME_LI_082</li>
+			<li>ME_LI_055</li>
+
+			<!-- BattleSmall -->
+			<li>ME_LI_002</li>
+			<li>ME_LI_032</li>
+			<li>ME_LI_033</li>
+
+			<!-- BattleMedium -->
+			<li>ME_LI_012</li>
+			<li>ME_LI_013</li>
+			<li>ME_LI_015</li>
+			<li>ME_LI_016</li>
+			<li>ME_LI_019</li>
+			<li>ME_LI_023</li>
+			<li>ME_LI_025</li>
+			<li>ME_LI_026</li>
+			<li>ME_LI_027</li>
+			<li>ME_LI_028</li>
+			<li>ME_LI_029</li>
+			<li>ME_LI_035</li>
+			<li>ME_LI_037</li>
+			<li>ME_LI_038</li>
+			<li>ME_LI_039</li>
+			<li>ME_LI_044</li>
+			<li>ME_LI_046</li>
+			<li>ME_LI_047</li>
+			<li>ME_LI_049</li>
+			<li>ME_LI_051</li>
+			<li>ME_LI_057</li>
+			<li>ME_LI_064</li>
+			<li>ME_LI_068</li>
+			<li>ME_LI_071</li>
+			<li>ME_LI_072</li>
+			<li>ME_LI_076</li>
+			<li>ME_LI_077</li>
+			<li>ME_LI_088</li>
+			<li>ME_LI_089</li>
+			<li>ME_LI_091</li>
+
+			<!-- BattleLarge -->
+			<li>ME_LI_059</li>
+			<li>ME_LI_067</li>
+
+			<!-- BattleLegendary -->
+			<li>ME_LI_001</li>
+			<li>ME_LI_006</li>
+			<li>ME_LI_036</li>
+			<li>ME_LI_052</li>
+			<li>ME_LI_061</li>
+			<li>ME_LI_066</li>
+			<li>ME_LI_080</li>
+			<li>ME_LI_084</li>
+			<li>ME_LI_086</li>
+
+			<!-- Custom Cues (DLC – Odyssey) -->
+			<li>ME_LI_ODY_002</li>
+			<li>ME_LI_ODY_003</li>
+			<li>ME_LI_ODY_004</li>
+			<li>ME_LI_ODY_005</li>
+
+			<!-- Custom Cues (DLC – Biotech) -->
+			<li>ME_LI_BIO_002</li>
+			<li>ME_LI_BIO_003</li>
+			<li>ME_LI_BIO_004</li>
+
+			<!-- Custom Cues (DLC – Ideology) -->
+			<li>ME_LI_IDE_002</li>
+			<li>ME_LI_IDE_003</li>
+
+			<!-- Custom Cues (DLC – Royalty) -->
+			<li>ME_LI_ROY_002</li>
+			<li>ME_LI_ROY_003</li>
+			<li>ME_LI_ROY_004</li>
+		</tracks>
+	</MusicExpanded.ThemeDef>
+</Defs>

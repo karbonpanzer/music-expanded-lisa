@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Ambient Tracks (No Cue) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_003</defName>
+		<label>Lisa – All Hail the Fishmen</label>
+		<clipPath>MusicExpanded/Lisa/All_Hail_the_Fishmen</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_004</defName>
+		<label>Lisa – Balloon Man</label>
+		<clipPath>MusicExpanded/Lisa/Balloon_Man</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_005</defName>
+		<label>Lisa – Bath Boys</label>
+		<clipPath>MusicExpanded/Lisa/Bath_Boys</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_007</defName>
+		<label>Lisa – Beehive</label>
+		<clipPath>MusicExpanded/Lisa/Beehive</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_008</defName>
+		<label>Lisa – Big Boy's Call</label>
+		<clipPath>MusicExpanded/Lisa/Big_Boy_s_Call</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_009</defName>
+		<label>Lisa – Bile</label>
+		<clipPath>MusicExpanded/Lisa/Bile</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_010</defName>
+		<label>Lisa – Bill Collectors</label>
+		<clipPath>MusicExpanded/Lisa/Bill_Collectors</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_011</defName>
+		<label>Lisa – Biscuits n Gravy</label>
+		<clipPath>MusicExpanded/Lisa/Biscuits_n_Gravy</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_014</defName>
+		<label>Lisa – Bloodmoon Rising</label>
+		<clipPath>MusicExpanded/Lisa/Bloodmoon_Rising</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_017</defName>
+		<label>Lisa – Bradley</label>
+		<clipPath>MusicExpanded/Lisa/Bradley</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_018</defName>
+		<label>Lisa – Bradley Baby</label>
+		<clipPath>MusicExpanded/Lisa/Bradley_Baby</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_020</defName>
+		<label>Lisa – Burning Sunset</label>
+		<clipPath>MusicExpanded/Lisa/Burning_Sunset</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_021</defName>
+		<label>Lisa – Cassette Blues</label>
+		<clipPath>MusicExpanded/Lisa/Cassette_Blues</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_022</defName>
+		<label>Lisa – Child's Call</label>
+		<clipPath>MusicExpanded/Lisa/Child_s_Call</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_030</defName>
+		<label>Lisa – Deep Inside Me</label>
+		<clipPath>MusicExpanded/Lisa/Deep_Inside_Me</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_031</defName>
+		<label>Lisa – Desert Stroll</label>
+		<clipPath>MusicExpanded/Lisa/Desert_Stroll</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_040</defName>
+		<label>Lisa – Forever Turbo Heat Dance</label>
+		<clipPath>MusicExpanded/Lisa/Forever_Turbo_Heat_Dance</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_041</defName>
+		<label>Lisa – Garbage Day</label>
+		<clipPath>MusicExpanded/Lisa/Garbage_Day</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_042</defName>
+		<label>Lisa – Give Up</label>
+		<clipPath>MusicExpanded/Lisa/Give_Up</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_043</defName>
+		<label>Lisa – Go Home Boys</label>
+		<clipPath>MusicExpanded/Lisa/Go_Home_Boys</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_045</defName>
+		<label>Lisa – God's Call</label>
+		<clipPath>MusicExpanded/Lisa/God_s_Call</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_048</defName>
+		<label>Lisa – Hernandez Ocean</label>
+		<clipPath>MusicExpanded/Lisa/Hernandez_Ocean</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_050</defName>
+		<label>Lisa – Hot Soup Baby</label>
+		<clipPath>MusicExpanded/Lisa/Hot_Soup_Baby</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_053</defName>
+		<label>Lisa – Last Call Before Hell</label>
+		<clipPath>MusicExpanded/Lisa/Last_Call_Before_Hell</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_054</defName>
+		<label>Lisa – Life is Trash</label>
+		<clipPath>MusicExpanded/Lisa/Life_is_Trash</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_056</defName>
+		<label>Lisa – Lord</label>
+		<clipPath>MusicExpanded/Lisa/Lord</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_058</defName>
+		<label>Lisa – Men at Work</label>
+		<clipPath>MusicExpanded/Lisa/Men_at_Work</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_060</defName>
+		<label>Lisa – Muddy Waters</label>
+		<clipPath>MusicExpanded/Lisa/Muddy_Waters</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_062</defName>
+		<label>Lisa – Ode to the Oblivious</label>
+		<clipPath>MusicExpanded/Lisa/Ode_to_the_Oblivious</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_063</defName>
+		<label>Lisa – Ollie's</label>
+		<clipPath>MusicExpanded/Lisa/Ollie_s</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<!-- MainMenu and Credits Tracks -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_082</defName>
+		<label>Lisa – The Sireen's Call</label>
+		<clipPath>MusicExpanded/Lisa/The_Sireen_s_Call</clipPath>
+		<cue>MainMenu</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_055</defName>
+		<label>Lisa – Live in Joy</label>
+		<clipPath>MusicExpanded/Lisa/Live_in_Joy</clipPath>
+		<cue>Credits</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- Battle Tracks -->
+	<!-- BattleSmall -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_002</defName>
+		<label>Lisa – Air Raid</label>
+		<clipPath>MusicExpanded/Lisa/Air_Raid</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_032</defName>
+		<label>Lisa – Devil's Bath Boys</label>
+		<clipPath>MusicExpanded/Lisa/Devil_s_Bath_Boys</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_033</defName>
+		<label>Lisa – Die Die Die</label>
+		<clipPath>MusicExpanded/Lisa/Die_Die_Die</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- BattleMedium -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_012</defName>
+		<label>Lisa – Blood for Sex</label>
+		<clipPath>MusicExpanded/Lisa/Blood_for_Sex</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_013</defName>
+		<label>Lisa – Blood Simmer</label>
+		<clipPath>MusicExpanded/Lisa/Blood_Simmer</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_015</defName>
+		<label>Lisa – Bo's Bro</label>
+		<clipPath>MusicExpanded/Lisa/Bo_s_Bro</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_016</defName>
+		<label>Lisa – Boy Oh Boy</label>
+		<clipPath>MusicExpanded/Lisa/Boy_Oh_Boy</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_019</defName>
+		<label>Lisa – Brawlin</label>
+		<clipPath>MusicExpanded/Lisa/Brawlin</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_023</defName>
+		<label>Lisa – Chris Columbo</label>
+		<clipPath>MusicExpanded/Lisa/Chris_Columbo</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_025</defName>
+		<label>Lisa – Cosmic Boys</label>
+		<clipPath>MusicExpanded/Lisa/Cosmic_Boys</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_026</defName>
+		<label>Lisa – Crossbones</label>
+		<clipPath>MusicExpanded/Lisa/Crossbones</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_027</defName>
+		<label>Lisa – Dandy Boy</label>
+		<clipPath>MusicExpanded/Lisa/Dandy_Boy</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_028</defName>
+		<label>Lisa – Death Lingers</label>
+		<clipPath>MusicExpanded/Lisa/Death_Lingers</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_029</defName>
+		<label>Lisa – Death Queen</label>
+		<clipPath>MusicExpanded/Lisa/Death_Queen</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_035</defName>
+		<label>Lisa – Evil Draws Near</label>
+		<clipPath>MusicExpanded/Lisa/Evil_Draws_Near</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_037</defName>
+		<label>Lisa – F k You</label>
+		<clipPath>MusicExpanded/Lisa/F_k_You</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_038</defName>
+		<label>Lisa – Father’s Call</label>
+		<clipPath>MusicExpanded/Lisa/Father_s_Call</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_039</defName>
+		<label>Lisa – Foreign Objection</label>
+		<clipPath>MusicExpanded/Lisa/Foreign_Objection</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_044</defName>
+		<label>Lisa – Go Home Johnny</label>
+		<clipPath>MusicExpanded/Lisa/Go_Home_Johnny</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_046</defName>
+		<label>Lisa – Goodbye</label>
+		<clipPath>MusicExpanded/Lisa/Goodbye</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_047</defName>
+		<label>Lisa – Goodbye Baby</label>
+		<clipPath>MusicExpanded/Lisa/Goodbye_Baby</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_049</defName>
+		<label>Lisa – Horse Sh t</label>
+		<clipPath>MusicExpanded/Lisa/Horse_Sh_t</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_051</defName>
+		<label>Lisa – I Am Satan</label>
+		<clipPath>MusicExpanded/Lisa/I_Am_Satan</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_057</defName>
+		<label>Lisa – Man’s Worst Friend</label>
+		<clipPath>MusicExpanded/Lisa/Man_s_Worst_Friend</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_064</defName>
+		<label>Lisa – Pebble Man</label>
+		<clipPath>MusicExpanded/Lisa/Pebble_Man</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_068</defName>
+		<label>Lisa – Rando Road</label>
+		<clipPath>MusicExpanded/Lisa/Rando_Road</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_071</defName>
+		<label>Lisa – Soft Skin</label>
+		<clipPath>MusicExpanded/Lisa/Soft_Skin</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_072</defName>
+		<label>Lisa – Steel Mill</label>
+		<clipPath>MusicExpanded/Lisa/Steel_Mill</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_076</defName>
+		<label>Lisa – Super Working Stiff</label>
+		<clipPath>MusicExpanded/Lisa/Super_Working_Stiff</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_077</defName>
+		<label>Lisa – Tallgrass Tussle</label>
+		<clipPath>MusicExpanded/Lisa/Tallgrass_Tussle</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_088</defName>
+		<label>Lisa – Wierd Sh t</label>
+		<clipPath>MusicExpanded/Lisa/Wierd_Sh_t</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_089</defName>
+		<label>Lisa – Wonder Wizard</label>
+		<clipPath>MusicExpanded/Lisa/Wonder_Wizard</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_091</defName>
+		<label>Lisa – Working Stiff</label>
+		<clipPath>MusicExpanded/Lisa/Working_Stiff</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- BattleLarge -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_059</defName>
+		<label>Lisa – Men's Hair Club</label>
+		<clipPath>MusicExpanded/Lisa/Men_s_Hair_Club</clipPath>
+		<cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_067</defName>
+		<label>Lisa – Rando March</label>
+		<clipPath>MusicExpanded/Lisa/Rando_March</clipPath>
+		<cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- BattleLegendary -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_001</defName>
+		<label>Lisa – Zaladin</label>
+		<clipPath>MusicExpanded/Lisa/Zaladin</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_006</defName>
+		<label>Lisa – Beam Brain</label>
+		<clipPath>MusicExpanded/Lisa/Beam_Brain</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_036</defName>
+		<label>Lisa – Exploding Hearts</label>
+		<clipPath>MusicExpanded/Lisa/Exploding_Hearts</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_052</defName>
+		<label>Lisa – Joy Boy</label>
+		<clipPath>MusicExpanded/Lisa/Joy_Boy</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_061</defName>
+		<label>Lisa – My Lord My Wally</label>
+		<clipPath>MusicExpanded/Lisa/My_Lord_My_Wally</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_066</defName>
+		<label>Lisa – Praise Wally</label>
+		<clipPath>MusicExpanded/Lisa/Praise_Wally</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_080</defName>
+		<label>Lisa – The End is Nigh</label>
+		<clipPath>MusicExpanded/Lisa/The_End_is_Nigh</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_084</defName>
+		<label>Lisa – War Season</label>
+		<clipPath>MusicExpanded/Lisa/War_Season</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_086</defName>
+		<label>Lisa – Welcome to Hell</label>
+		<clipPath>MusicExpanded/Lisa/Welcome_to_Hell</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- Additional Custom Cues (DLC – Odyssey) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_ODY_002</defName>
+		<label>Lisa – Burning Sunset</label>
+		<clipPath>MusicExpanded/Lisa/Burning_Sunset</clipPath>
+		<cue>Custom</cue>
+		<cueData>VolcanicAsh</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_ODY_003</defName>
+		<label>Lisa – Muddy Waters</label>
+		<clipPath>MusicExpanded/Lisa/Muddy_Waters</clipPath>
+		<cue>Custom</cue>
+		<cueData>SeasonalFlooding</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_ODY_004</defName>
+		<label>Lisa – Vroom Vroom</label>
+		<clipPath>MusicExpanded/Lisa/Vroom_Vroom</clipPath>
+		<cue>Custom</cue>
+		<cueData>Gravship</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_ODY_005</defName>
+		<label>Lisa – Super Working Stiff</label>
+		<clipPath>MusicExpanded/Lisa/Super_Working_Stiff</clipPath>
+		<cue>Custom</cue>
+		<cueData>PassengerShuttle</cueData>
+	</MusicExpanded.TrackDef>
+
+	<!-- Additional Custom Cues (DLC – Biotech) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_BIO_002</defName>
+		<label>Lisa – Summer Breeze</label>
+		<clipPath>MusicExpanded/Lisa/Summer_Breeze</clipPath>
+		<cue>Custom</cue>
+		<cueData>PoluxTreeSpawn</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_BIO_003</defName>
+		<label>Lisa – Bile</label>
+		<clipPath>MusicExpanded/Lisa/Bile</clipPath>
+		<cue>Custom</cue>
+		<cueData>NoxiousHaze</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_BIO_004</defName>
+		<label>Lisa – Bradley Baby</label>
+		<clipPath>MusicExpanded/Lisa/Bradley_Baby</clipPath>
+		<cue>Custom</cue>
+		<cueData>RefugeePodCrash_Baby</cueData>
+	</MusicExpanded.TrackDef>
+
+	<!-- Additional Custom Cues (DLC – Ideology) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_IDE_002</defName>
+		<label>Lisa – Biscuits n Gravy</label>
+		<clipPath>MusicExpanded/Lisa/Biscuits_n_Gravy</clipPath>
+		<cue>Custom</cue>
+		<cueData>GiveQuest_Beggars</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_IDE_003</defName>
+		<label>Lisa – Beehive</label>
+		<clipPath>MusicExpanded/Lisa/Beehive</clipPath>
+		<cue>Custom</cue>
+		<cueData>Infestation_Jelly</cueData>
+	</MusicExpanded.TrackDef>
+
+	<!-- Additional Custom Cues (DLC – Royalty) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_ROY_002</defName>
+		<label>Lisa – Summer Love</label>
+		<clipPath>MusicExpanded/Lisa/Summer_Love</clipPath>
+		<cue>Custom</cue>
+		<cueData>AnimaTreeSpawn</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_ROY_003</defName>
+		<label>Lisa – Air Raid</label>
+		<clipPath>MusicExpanded/Lisa/Air_Raid</clipPath>
+		<cue>Custom</cue>
+		<cueData>ProblemCauser</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_LI_ROY_004</defName>
+		<label>Lisa – Vroom Vroom</label>
+		<clipPath>MusicExpanded/Lisa/Vroom_Vroom</clipPath>
+		<cue>Custom</cue>
+		<cueData>TravelingShuttle</cueData>
+	</MusicExpanded.TrackDef>
+</Defs>
